@@ -1,0 +1,1 @@
+You can change "medal_width" in scoreboard.res to 15.
